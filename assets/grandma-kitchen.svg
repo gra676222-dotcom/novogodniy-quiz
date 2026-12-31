@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440">
+<defs>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#dce9e5"/><stop offset="1" stop-color="#f2e5ce"/></linearGradient>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#b77c52"/><stop offset="1" stop-color="#815238"/></linearGradient>
+ <linearGradient id="snow" x2="0" y2="1"><stop stop-color="#b8d2dc"/><stop offset="1" stop-color="#edf4ef"/></linearGradient>
+</defs>
+<rect width="900" height="440" fill="url(#wall)"/>
+<path d="M0 0H900V28H0Z" fill="#315744"/>
+<path d="M0 28H900" stroke="#e9c878" stroke-width="5" stroke-dasharray="4 20"/>
+<!-- snowy window -->
+<rect x="52" y="58" width="238" height="205" rx="9" fill="#fff5df" stroke="#8a6547" stroke-width="12"/>
+<rect x="65" y="71" width="212" height="179" fill="url(#snow)"/>
+<path d="M171 71V250M65 160H277" stroke="#fff5df" stroke-width="10"/>
+<path d="M72 217Q126 180 173 213T271 208V250H65V224Z" fill="#fff"/>
+<g fill="#fff" opacity=".95"><circle cx="100" cy="106" r="5"/><circle cx="220" cy="125" r="4"/><circle cx="145" cy="190" r="4"/><circle cx="245" cy="178" r="6"/><path d="M115 135l7 7m-7 0 7-7M230 91l7 7m-7 0 7-7"/></g>
+<!-- curtain -->
+<path d="M45 52Q92 82 88 164Q85 224 54 262L42 258Q65 180 53 60Z" fill="#a64b46"/>
+<path d="M294 52Q257 83 263 165Q268 226 292 262L304 258Q281 180 291 60Z" fill="#a64b46"/>
+<!-- tree -->
+<path d="M710 294L784 80L858 294Z" fill="#315f45"/>
+<path d="M730 237L784 105L838 237Z" fill="#3c7651"/>
+<path d="M747 183L784 113L821 183Z" fill="#4a845a"/>
+<rect x="774" y="289" width="20" height="46" fill="#79513a"/>
+<g fill="#e7c56e"><circle cx="770" cy="212" r="8"/><circle cx="813" cy="251" r="8"/><circle cx="783" cy="155" r="7"/><path d="M784 73l8 17h-16Z"/></g>
+<g fill="#b84c47"><circle cx="746" cy="254" r="7"/><circle cx="824" cy="204" r="7"/><circle cx="786" cy="245" r="7"/></g>
+<!-- wall shelf -->
+<rect x="350" y="108" width="250" height="13" rx="5" fill="#916447"/>
+<path d="M374 121V156M577 121V156" stroke="#916447" stroke-width="7"/>
+<g><rect x="380" y="72" width="42" height="36" rx="5" fill="#f3e5c7"/><path d="M386 80h30M386 88h30" stroke="#b65a4e" stroke-width="4"/><path d="M449 108V74h42v34Z" fill="#54755a"/><path d="M454 83h32" stroke="#f6e5c5" stroke-width="4"/><path d="M526 108V77h43v31Z" fill="#b65a4e"/><path d="M532 85h31" stroke="#f7e7c9" stroke-width="4"/></g>
+<!-- kettle / samovar -->
+<ellipse cx="474" cy="286" rx="65" ry="13" fill="#6f4a35" opacity=".2"/>
+<path d="M431 211Q425 184 449 175H501Q524 185 518 211L510 279H440Z" fill="#c18a4d" stroke="#80552f" stroke-width="5"/>
+<path d="M447 177Q475 146 504 177Z" fill="#d9aa62" stroke="#80552f" stroke-width="4"/>
+<path d="M460 145Q475 130 490 145L485 165H465Z" fill="#b8793e" stroke="#80552f" stroke-width="4"/>
+<path d="M431 212Q394 197 397 226Q399 247 433 243M517 212Q550 197 553 226Q551 247 515 243" fill="none" stroke="#80552f" stroke-width="9"/>
+<path d="M448 224H502" stroke="#f1d49a" stroke-width="7"/>
+<circle cx="475" cy="251" r="14" fill="#e9d29d" stroke="#80552f" stroke-width="4"/>
+<!-- table -->
+<path d="M0 326Q180 298 450 321T900 316V440H0Z" fill="url(#wood)"/>
+<path d="M0 325Q180 297 450 320T900 315" fill="none" stroke="#f0d7ad" stroke-width="12"/>
+<path d="M0 340Q180 315 450 337T900 332" fill="none" stroke="#f4e6c8" stroke-width="3" stroke-dasharray="8 8"/>
+<!-- tablecloth -->
+<path d="M140 326Q440 350 740 321L720 420Q440 445 160 420Z" fill="#f7edda" stroke="#d8c59d" stroke-width="4"/>
+<path d="M170 348Q440 367 710 345M176 390Q440 411 704 388" fill="none" stroke="#b65a50" stroke-width="4" stroke-dasharray="4 8"/>
+<!-- pie platter -->
+<ellipse cx="292" cy="345" rx="94" ry="23" fill="#6b4937" opacity=".25"/>
+<ellipse cx="292" cy="332" rx="94" ry="23" fill="#fff4d7" stroke="#b88b57" stroke-width="5"/>
+<path d="M226 327Q226 292 257 298Q276 270 299 297Q326 279 343 304Q368 306 361 332Z" fill="#c98643" stroke="#9c5e32" stroke-width="4"/>
+<path d="M244 316Q260 305 274 316T304 315T338 315" fill="none" stroke="#f4d18c" stroke-width="7"/>
+<g fill="#a44c3d"><circle cx="270" cy="309" r="5"/><circle cx="315" cy="305" r="5"/><circle cx="342" cy="321" r="4"/></g>
+<!-- mandarins -->
+<g><circle cx="610" cy="327" r="27" fill="#e88932"/><circle cx="653" cy="338" r="24" fill="#f09a38"/><path d="M607 299l5-8 7 6M651 314l4-7 7 6" stroke="#47764b" stroke-width="6" fill="none"/><path d="M590 327q20-14 40 0M636 338q17-13 34 0" fill="none" stroke="#ffc46a" stroke-width="3"/></g>
+<!-- mug -->
+<path d="M720 318H781V370Q778 391 751 391Q723 391 720 370Z" fill="#f6ead1" stroke="#8a5c43" stroke-width="5"/>
+<path d="M781 329Q820 321 812 353Q808 370 780 365" fill="none" stroke="#8a5c43" stroke-width="7"/>
+<path d="M730 343H771" stroke="#b64d46" stroke-width="7"/>
+<path d="M738 306Q727 289 741 279M756 306Q745 286 760 271" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<!-- yarn and knitting needles -->
+<circle cx="105" cy="365" r="35" fill="#b84e49"/><path d="M78 350Q105 331 131 352M76 365Q106 385 135 364M86 389Q105 351 124 389" fill="none" stroke="#e9a29a" stroke-width="5"/>
+<path d="M75 332L163 292M92 342L178 303" stroke="#d4aa62" stroke-width="5" stroke-linecap="round"/>
+<path d="M160 293l12-11M178 304l13-10" stroke="#7b573e" stroke-width="3"/>
+<!-- socks -->
+<path d="M823 365h28v29q0 12 16 15v13h-48q-10-10 2-23Z" fill="#d8e2d3" stroke="#55745b" stroke-width="4"/>
+<path d="M823 374h28M823 383h28" stroke="#b54d48" stroke-width="5"/>
+<text x="450" y="425" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#fff0d6">Тёплый новогодний вечер у бабушки</text>
+</svg>
